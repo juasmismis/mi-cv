@@ -33,7 +33,7 @@ body {
   align-items: flex-start;
   margin-bottom: 2rem;
   padding-bottom: 1.5rem;
-  border-bottom: 2px solid #007854;
+  border-bottom: 2px solid #C8171C;
 }
 
 .cv-photo {
@@ -41,14 +41,14 @@ body {
   height: 140px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid #007854;
+  border: 3px solid #C8171C;
   flex-shrink: 0;
 }
 
 .cv-intro h1 {
   margin: 0 0 0.25rem;
   font-size: 1.75rem;
-  color: #005a3c;
+  color: #C8171C;
 }
 
 .cv-role {
@@ -63,7 +63,7 @@ body {
 }
 
 .cv-email a {
-  color: #007854;
+  color: #C8171C;
   text-decoration: none;
   font-weight: 600;
 }
@@ -98,7 +98,7 @@ body {
   display: inline-block;
   margin-top: 0.5rem;
   padding: 0.6rem 1.2rem;
-  background: #007854;
+  background: #C8171C;
   color: #fff !important;
   text-decoration: none !important;
   border-radius: 6px;
