@@ -52,7 +52,7 @@ body {
 }
 
 .cv-role {
-  margin: 0 0 0.75rem;
+  margin: 0 0 0.75rem;_prueba
   font-size: 0.95rem;
   color: #555;
 }
@@ -108,4 +108,17 @@ body {
 
 .btn-contact:hover {
   background: #005a3c;
+}
+
+.foto_prueba{
+	animation: mover 5s infinite alternate ease-in-out;
+}
+
+@keyframes mover {
+	0% {
+		transform: translateX(0);
+	}
+	100% {
+		transform: translateX(300px);
+	}
 }
